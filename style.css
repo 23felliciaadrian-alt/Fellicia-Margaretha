@@ -1,0 +1,254 @@
+/* Import Font Poppins untuk tampilan modern */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Variabel Warna Biru Elegan */
+:root {
+    --primary-blue: #004d99; /* Biru tua/navy yang premium */
+    --secondary-blue: #007bff; /* Biru cerah untuk aksen */
+    --background-light: #f4f7f9; /* Latar belakang super terang */
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+    --text-light: #fefefe;
+    --shadow-light: 0 4px 12px rgba(0, 77, 153, 0.1); /* Shadow elegan dengan sentuhan biru */
+    --border-radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+    transition: background-color 0.3s;
+}
+
+/* --- Header & Footer --- */
+.header {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--card-bg);
+    color: var(--primary-blue);
+    border-top: 1px solid #e0e0e0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* --- Tata Letak Konten Utama --- */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: var(--primary-blue);
+    margin-bottom: 25px;
+    border-left: 5px solid var(--secondary-blue);
+    padding-left: 10px;
+}
+
+/* --- Daftar Universitas (Kartu) --- */
+.university-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.university-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+    border: 1px solid transparent; /* Border default */
+}
+
+.university-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 77, 153, 0.2);
+    border: 1px solid var(--secondary-blue); /* Aksen hover */
+}
+
+.university-card h3 {
+    color: var(--primary-blue);
+    margin-bottom: 8px;
+    font-size: 1.25em;
+    font-weight: 700;
+}
+
+.university-card p {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* --- Panel Detail --- */
+.detail-panel {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    margin-bottom: 40px;
+}
+
+.detail-title {
+    color: var(--primary-blue);
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.detail-reputation {
+    font-style: italic;
+    color: var(--secondary-blue);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.detail-description {
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.feature-list h3 {
+    color: var(--text-dark);
+    border-bottom: 2px solid var(--primary-blue);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.feature-list ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.feature-list li {
+    background-color: var(--background-light);
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border-left: 4px solid var(--secondary-blue);
+    transition: background-color 0.2s;
+}
+
+.feature-list li:hover {
+    background-color: #e3f2fd; /* Biru sangat muda */
+}
+
+.hidden {
+    display: none;
+}
+
+/* Tombol Kembali/Tutup */
+.close-btn {
+    background-color: #dc3545; /* Merah untuk tombol tutup */
+    color: var(--text-light);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    margin-bottom: 20px;
+}
+
+.close-btn:hover {
+    background-color: #c82333;
+}
+
+/* --- Agent Konsultasi --- */
+.agent-consultation-section {
+    padding-top: 20px;
+}
+
+.agent-prompt-box {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+}
+
+.agent-prompt-box p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    font-weight: 400;
+    color: var(--primary-blue);
+}
+
+#consultation-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+#consultation-form input,
+#consultation-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+#consultation-form input:focus,
+#consultation-form select:focus {
+    border-color: var(--secondary-blue);
+    outline: none;
+}
+
+.submit-btn {
+    background-color: var(--secondary-blue);
+    color: var(--text-light);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1em;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+.recommendation-result {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid var(--secondary-blue);
+    border-radius: 8px;
+    background-color: #e6f7ff; /* Latar belakang biru sangat muda untuk hasil */
+    white-space: pre-wrap; /* Mempertahankan format teks dari JS */
+    font-size: 1em;
+}

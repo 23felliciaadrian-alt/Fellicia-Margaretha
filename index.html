@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Pendidikan Korea 🇰🇷</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🎓 Agent Pendidikan Korea: Panduan Universitas Terbaik</h1>
+        <p>Jelajahi profil universitas elit Korea Selatan dengan tampilan yang profesional dan elegan.</p>
+    </header>
+
+    <main class="container">
+        <section class="university-list-section">
+            <h2 class="section-title">✨ Profil Universitas Unggulan</h2>
+            <div id="university-list" class="university-cards-container">
+                </div>
+        </section>
+
+        <section id="detail-panel" class="detail-panel hidden">
+            <button class="close-btn" onclick="closeDetailPanel()">Kembali</button>
+            <h2 id="detail-title" class="detail-title"></h2>
+            <p id="detail-reputation" class="detail-reputation"></p>
+            <p id="detail-description" class="detail-description"></p>
+            
+            <div class="feature-list">
+                <h3>Keunggulan Utama:</h3>
+                <ul id="detail-features">
+                    </ul>
+            </div>
+        </section>
+
+        <section class="agent-consultation-section">
+            <h2 class="section-title">🤖 Konsultasi Studi Personal</h2>
+            <div class="agent-prompt-box">
+                <p>Silakan berikan detail preferensi Anda untuk mendapatkan rekomendasi universitas terbaik:</p>
+                <form id="consultation-form">
+                    <label for="minat">Minat Jurusan:</label>
+                    <input type="text" id="minat" placeholder="Contoh: Teknik Komputer, Ekonomi, Sastra Korea" required>
+
+                    <label for="jenjang">Jenjang Pendidikan:</label>
+                    <select id="jenjang" required>
+                        <option value="">Pilih Jenjang</option>
+                        <option value="S1">Sarjana (S1)</option>
+                        <option value="S2">Master (S2)</option>
+                        <option value="S3">Doktor (S3)</option>
+                    </select>
+
+                    <label for="beasiswa">Kebutuhan Beasiswa:</label>
+                    <select id="beasiswa" required>
+                        <option value="Ya">Ya, butuh penuh/parsial</option>
+                        <option value="Tidak">Tidak, pembiayaan mandiri</option>
+                    </select>
+
+                    <label for="lokasi">Preferensi Lokasi:</label>
+                    <input type="text" id="lokasi" placeholder="Contoh: Seoul, Gyeonggi, Busan" required>
+
+                    <button type="submit" class="submit-btn">Dapatkan Rekomendasi</button>
+                </form>
+                <div id="recommendation-result" class="recommendation-result">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Agent Pendidikan Korea. Tampilan Elegan & Profesional.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
